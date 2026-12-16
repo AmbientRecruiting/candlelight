@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candlelight Concert – Staff Info &amp; ROS – 12/18 &amp; 12/19</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, clear call sheet for event staff reading on a phone
+   IDEA: the printed call sheet handed out before a candlelit show
+   PICTURE: a wall of candles glowing at the top, with the night's key times laid over it
+   COLOUR and TYPE: wine ground, wax ivory, candle-flame gold accent; Cormorant titles, Inter text
+   LAYOUT: one column, day switcher, then sections in the order staff need them */
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ef,#1a0b11);--ink:light-dark(#2a1418,#f4ebe0);--soft:light-dark(#6d5458,#c9b6ad);--card:light-dark(#ffffff,#26131a);--line:light-dark(#e7dbd0,#3d2129);--wine:#4a1426;--flame:#f2b544;--warn:light-dark(#fde9e7,#3a1519);--warnink:light-dark(#8d1f1a,#ffb4aa)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:30px;margin-bottom:12px}
+a{color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--soft);font-weight:600}
+.t{white-space:nowrap;font-weight:600}
+ul{margin:0;padding-left:20px}li{margin:4px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--soft);font-size:13px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.hero{background:var(--wine);color:#f7ede2;position:relative;overflow:hidden}
+.hero svg{position:absolute;inset:auto 0 0 0;width:100%;height:150px;opacity:.9}
+.hero .wrap{position:relative;padding-top:40px;padding-bottom:170px}
+.hero h1{font-size:clamp(34px,6vw,52px)}
+.hero p{margin:10px 0 0;color:#e8d5c8}
+.ver{display:inline-block;margin-top:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:8px 12px;font-size:14px}
+.ver b{color:var(--flame)}
+@keyframes fl{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.86)}}
+.fl{transform-box:fill-box;transform-origin:50% 100%;animation:fl 2.4s ease-in-out infinite}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <h1>Candlelight Concert<br>Staff Info &amp; Run of Show</h1>
+    <p>Friday, December 18 &amp; Saturday, December 19 · Kirkbride Hall, Traverse City</p>
+    <div class="ver">ROS <b>version <span id="vn">1</span></b> · updated <span id="vd">Dec 11, 2026</span><br>Once you've read it, text Aerie <b>"Got it v<span id="vn2">1</span>"</b> at (231) 590-4068.</div>
+  </div>
+  <svg viewBox="0 0 800 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f2b544" stop-opacity=".55"/><stop offset="1" stop-color="#f2b544" stop-opacity="0"/></radialGradient>
+      <linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#f6eadb"/><stop offset=".7" stop-color="#e9d6c1"/><stop offset="1" stop-color="#c9ae94"/></linearGradient>
+      <g id="c"><circle cx="0" cy="-8" r="26" fill="url(#g)"/><path class="fl" d="M0 -22 C5 -14 5 -8 0 -4 C-5 -8 -5 -14 0 -22Z" fill="#ffd27a"/><rect x="-9" y="-4" width="18" height="60" rx="3" fill="url(#w)"/></g>
+    </defs>
+    <rect y="138" width="800" height="12" fill="#2e0b17"/>
+    <use href="#c" x="60" y="92"/><use href="#c" x="88" y="70"/><use href="#c" x="116" y="98"/>
+    <use href="#c" x="250" y="80"/><use href="#c" x="278" y="104"/><use href="#c" x="306" y="62"/><use href="#c" x="334" y="96"/>
+    <use href="#c" x="480" y="88"/><use href="#c" x="508" y="66"/><use href="#c" x="536" y="100"/>
+    <use href="#c" x="670" y="74"/><use href="#c" x="698" y="98"/><use href="#c" x="726" y="84"/>
+  </svg>
+</header>
+
+<style>
+.days{display:flex;gap:8px;margin:22px 0 6px;flex-wrap:wrap}
+.days button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.days button[aria-pressed=true]{background:var(--wine);color:#fff;border-color:var(--wine)}
+.days button:focus-visible{outline:3px solid var(--flame);outline-offset:2px}
+.glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 4px}
+.glance div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.glance small{display:block;color:var(--soft);font-size:13px}
+.glance b{display:block;font-size:17px;white-space:nowrap}
+.glance span{font-size:13px;color:var(--soft)}
+@media(max-width:600px){.glance{grid-template-columns:minmax(0,1fr)}}
+.note{background:var(--card);border-left:4px solid var(--flame);border-radius:6px;padding:12px 14px;margin:14px 0 0}
+</style>
+<main class="wrap">
+  <div class="days" role="group" aria-label="Choose event day">
+    <button id="d1" aria-pressed="true">Fri, Dec 18</button>
+    <button id="d2" aria-pressed="false">Sat, Dec 19</button>
+  </div>
+  <div class="glance" id="glance"></div>
+  <p class="note" id="daynote"></p>
+
+  <section class="band" style="border-top:0">
+    <h2>Who's working</h2>
+    <table class="stack"><thead><tr><th>Name</th><th>Position</th><th>Arrive</th></tr></thead><tbody id="staff"></tbody></table>
+  </section>
+
+<style>
+.alert{background:var(--warn);color:var(--warnink);border-radius:10px;padding:14px 16px;margin:10px 0}
+.alert b{color:inherit}
+</style>
+  <section class="band">
+    <h2>Important</h2>
+    <div class="alert"><b>Ambient Recruiting is your direct employer.</b> If any staffing issues come up, or you want to work more events, talk with Aerie at Ambient Recruiting. All issues, concerns and questions go through Aerie: call or text <b>(231) 590-4068</b>.</div>
+    <div class="alert"><b>If you cannot make it to work,</b> you MUST call or text <b>Aerie at (231) 590-4068</b> AND the Event Lead before your shift. If you do not contact Aerie, you will no longer be eligible to work these events.</div>
+  </section>
+
+<style>.tbtn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;background:var(--wine);color:#fff;font-weight:600;text-decoration:none}.tbtn:focus-visible{outline:3px solid var(--flame);outline-offset:2px}.tframe{width:100%;height:760px;border:1px solid var(--line);border-radius:10px;background:#fff;margin-top:6px}</style>
+  <section class="band">
+    <h2>Submit your hours</h2>
+    <p>At the end of <b>each shift</b>, fill out the Candlelight Time Sheet. It takes about a minute on your phone. Working both nights? Submit one for each day.</p>
+    <p><a class="tbtn" href="https://forms.cloud.microsoft/r/ce6yXqwxRN">Submit your hours</a></p>
+    <p>Submit by <b>Sunday at 12 PM</b> or your hours may not be paid on time. If you were sent home early after arriving on time, you'll still be paid for one hour. Note it on the form.</p>
+    <iframe class="tframe" src="https://forms.cloud.microsoft/r/ce6yXqwxRN?embed=true" title="Candlelight Time Sheet" loading="lazy" allowfullscreen></iframe>
+    <p style="color:var(--soft);font-size:14px">Trouble with the form? Text Aerie at (231) 590-4068.</p>
+  </section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.place{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.place b{display:block}
+@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+  <section class="band">
+    <h2>Locations</h2>
+    <div class="two">
+      <div class="place"><b>Kirkbride Hall</b><a href="https://www.google.com/maps/search/?api=1&query=700+Cottageview+Dr+Suite+200+Traverse+City+MI+49684">700 Cottageview Dr Suite 200</a><br>Traverse City, MI 49684<br><span style="color:var(--soft)">Free staff parking in the lot beside the building</span></div>
+      <div class="place"><b>U-Haul Moving &amp; Storage of Traverse City</b><a href="https://www.google.com/maps/search/?api=1&query=905+N+US+31+S+Traverse+City+MI+49685">905 N US 31 South</a><br>Traverse City, MI 49685<br><span style="color:var(--soft)">Load-in and load-out crew only</span></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <h2>Run of show</h2>
+    <table class="stack"><thead><tr><th>Time</th><th>What</th><th>Notes</th></tr></thead><tbody id="ros"></tbody></table>
+    <p style="color:var(--soft);font-size:14px">Exact cues are in Fever's <a id="roslink" href="#">ROS sheet for this day</a>.</p>
+  </section>
+
+  <section class="band">
+    <h2>Doors &amp; entry</h2>
+    <ul>
+      <li>Shows at <b>6:30 PM</b> and <b>8:45 PM</b>. Doors open <b>30 minutes before each show</b></li>
+      <li>Doors close at <b>6:30 PM</b> and <b>9:00 PM</b>. Do not let anyone in after that</li>
+      <li>Max onsite staff is <b>7</b></li>
+      <li>If the room is not full at door close, flag the Lead right away so Ashley or Chelsea (Fever) can decide whether to stay open</li>
+    </ul>
+  </section>
+
+  <section class="band">
+    <h2>Dress code</h2>
+    <ul>
+      <li>All black attire. Showtime needs a polished, dressy black outfit</li>
+      <li>Bring hygiene and freshen-up items, including deodorant, in case load-in gets strenuous</li>
+      <li><b>No alcohol or marijuana use while working</b> (zero tolerance)</li>
+    </ul>
+  </section>
+
+  <section class="band">
+    <h2>Programs</h2>
+    <p><b>Performers:</b> Listeso String Quartet</p><ul id="progs" style="margin-bottom:10px"></ul>
+    <ul>
+      <li><b>Check the QR code on each program banner before each show.</b> The banner must match the program for that show.</li>
+      <li>Stage decor: see photos in the <a href="https://docs.google.com/document/d/e/2PACX-1vRzotyigozFhdXvfV47Vjb8gCPBItLiGOat1CJa9MkbD06_adxRPEuuiwe7p1moVQn-cAWIMtuIzjNY/pub">venue guide</a>. The stage waterfall design needs all three layers.</li>
+    </ul>
+  </section>
+
+  <section class="band">
+    <h2>Candles &amp; seating</h2>
+    <div class="two">
+      <ul>
+        <li>Use <b>every candle</b> in the kit</li>
+        <li>Candles go out in groups of <b>3 or more</b>, never smaller</li>
+        <li>Use downtime to replace batteries in dim candles</li>
+      </ul>
+      <ul>
+        <li>Max 200 tickets per show</li>
+        <li>Zones from the stage back: <b>A</b>, <b>B</b>, <b>C</b></li>
+        <li>Rows per zone vary with sales. Check Fever Zone before setting zone signs</li>
+        <li>Fill rows fully, no gaps</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band">
+    <h2>Guest attendance</h2>
+    <p style="color:var(--soft);margin-top:0">Counts come from Fever and can change. Double-check before each show.</p>
+    <table><tbody id="att"></tbody></table>
+  </section>
+
+  <section class="band">
+    <h2>Teardown</h2>
+    <ul>
+      <li>Teardown begins after the final show. Work efficiently and carefully, and return the venue to its original condition.</li>
+      <li>Manual lifts up to 50 lb. Team-lift or use a cart for anything heavier.</li>
+      <li id="uhaul"></li>
+    </ul>
+  </section>
+
+  <section class="band">
+    <h2>Day-of contacts</h2>
+    <table class="stack"><thead><tr><th>Role</th><th>Name</th><th>Contact</th></tr></thead><tbody id="contacts"></tbody></table>
+    <p>If anything comes up during the event, tell Aerie and the Event Lead right away so it can be escalated to the Fever Event Manager.</p>
+  </section>
+  <p style="color:var(--soft);font-size:13px;padding:10px 0 40px">Ambient Recruiting · Event staff information</p>
+</main>
+
+<script>
+{
+const VERSION={n:2,date:"Dec 16, 2026"};
+const contacts=[["Staff Manager (Ambient Recruiting)","Aerie Kaminski","(231) 590-4068"],["Event Lead","Joshua Jacobson","(231) 499-1181"],["Fever Event Manager","Chelsea Stevenson-Hicks","(269) 650-0693"],["Fever Producer","Ashley Abdenour","(586) 601-8525"],["Kirkbride Hall","Chelsea Harland","(231) 941-1961"],["Kirkbride Hall","Ashley Moore","ashley@kirkbridehall.com"],["Security","See ROS","See ROS"]];
+const days={
+ d1:{glance:[["Load-in at U-Haul","2:00 – 3:00 PM","3 staff"],["Event at Kirkbride","3:00 – 10:15 PM","7 staff"],["Load-out","None tonight","Supplies stay at venue"]],
+  note:"Load-in crew meets at U-Haul at 2 PM. Everyone else arrives at Kirkbride Hall at 3 PM. There is no load-out on Friday.",
+  staff:[["Joshua Jacobson","Lead / U-Haul Driver","2 PM at U-Haul"],["Ivy Toomey","Assistant Lead · Load-In","2 PM at U-Haul"],["Aurora Toomey","Load-In","2 PM at U-Haul"],["Holly Crandall","Staff","3 PM at venue"],["Laura Middaugh","Staff","3 PM at venue"],["Nicole Bell","Staff","3 PM at venue"],["Martha Heinzman","Staff","3 PM at venue"]],
+  ros:[["1:30 PM","Josh: air up dolly tires","At U-Haul, before load-in (approved extra 30 min)"],["2:00 – 3:00 PM","U-Haul pickup & load-in","Lead, driver & load-in staff"],["3:00 PM","All staff arrive","Kirkbride Hall"],["3:15 PM","Setup","Candles, stage decor, zone signs, check-in, lobby"],["6:00 PM","Doors open – Show 1","Scan QR tickets, seat by zone"],["6:30 PM","Show 1 starts","Doors close at 6:30, no late entry"],["Between shows","Break / reset","Clear venue, replace dim candle batteries"],["8:15 PM","Doors open – Show 2","Seating begins"],["8:45 PM","Show 2 starts","Doors close at 9:00, no late entry"],["After show – 10:15 PM","Reset for Saturday","Leave supplies staged at the venue"]],
+  uhaul:"No U-Haul return Friday night. Supplies stay at the venue for Saturday.",
+  rosLink:"https://docs.google.com/spreadsheets/d/e/2PACX-1vTpZgmhyF4i1Q4tWjr8Be_fev252bTNXR3m-3UQeqk4gOmsyvzE4O1_iUbq874YFNNjQ-8p8vV4DMvN/pubhtml",
+  progs:[["Show 1 (6:30 PM)","Candlelight: Tribute to Michael Jackson","https://feverup.com/m/736925"],["Show 2 (8:45 PM)","Candlelight: 90s Unplugged","https://feverup.com/m/546352"]],
+  att:[["First show","150"],["Second show","163"],["Candlelight photos","10"],["Candle 3-pack","1"]]},
+ d2:{glance:[["Load-in","None tonight","Supplies already at venue"],["Event at Kirkbride","5:15 – 11:30 PM","7 staff"],["Load-out at U-Haul","11:30 PM – 12:20 AM","3 staff"]],
+  note:"Everyone arrives at Kirkbride Hall at 5:15 PM. Load-out crew returns supplies to U-Haul from 11:30 PM to 12:20 AM.",
+  staff:[["Joshua Jacobson","Lead / U-Haul Driver","5:15 PM at venue"],["Ivy Toomey","Assistant Lead · Load-Out","5:15 PM at venue"],["Aurora Toomey","Load-Out","5:15 PM at venue"],["Holly Crandall","Staff","5:15 PM at venue"],["Laura Middaugh","Staff","5:15 PM at venue"],["Nicole Bell","Staff","5:15 PM at venue"],["Martha Heinzman","Staff","5:15 PM at venue"]],
+  ros:[["5:15 PM","All staff arrive","Kirkbride Hall (venue rental starts 5:30 PM)"],["5:30 PM","Setup check","Candles, zone signs, check-in, lobby"],["6:00 PM","Doors open – Show 1","Scan QR tickets, seat by zone"],["6:30 PM","Show 1 starts","Doors close at 6:30, no late entry"],["Between shows","Break / reset","Clear venue, replace dim candle batteries"],["8:15 PM","Doors open – Show 2","Seating begins"],["8:45 PM","Show 2 starts","Doors close at 9:00, no late entry"],["After show – 11:30 PM","Clean up & load truck","Candle breakdown, pack U-Haul, out of venue by 11:30 PM"],["11:30 PM – 12:20 AM","Load-out","Lead, driver & load-out staff return supplies and the U-Haul"]],
+  uhaul:"U-Haul return: the Lead/driver returns the truck correctly at the end of the night and drops the key in the drop box.",
+  rosLink:"https://docs.google.com/spreadsheets/d/e/2PACX-1vSQtll-Hu5ZMVHHfRgVv4AY6wWEndqXOubMa8SLfioES-ZksHQxQYUtZv4A1hloq_mxQXBU7nPaX1pd/pubhtml",
+  progs:[["Show 1 (6:30 PM)","Candlelight: Christmas Carols on Strings","https://feverup.com/m/255702"],["Show 2 (8:45 PM)","Candlelight: Christmas Classics","https://feverup.com/m/656815"]],
+  att:[["First show","200"],["Second show","200"],["Candlelight photos","24"],["Candle 3-pack","1"]]}
+};
+const $=id=>document.getElementById(id);
+$("vn").textContent=VERSION.n;$("vn2").textContent=VERSION.n;$("vd").textContent=VERSION.date;
+const row=(a,cls)=>"<tr>"+a.map((c,i)=>`<td${i===0&&cls?` class="${cls}"`:""}>${c}</td>`).join("")+"</tr>";
+$("contacts").innerHTML=contacts.map(c=>row(c)).join("");
+function show(k){
+  const d=days[k];
+  $("glance").innerHTML=d.glance.map(g=>`<div><small>${g[0]}</small><b>${g[1]}</b><span>${g[2]}</span></div>`).join("");
+  $("daynote").textContent=d.note;
+  $("staff").innerHTML=d.staff.map(s=>row(s[0]==="Open"?['<span style="color:var(--soft)">Open spot</span>',s[1],s[2]]:s)).join("");
+  $("ros").innerHTML=d.ros.map(r=>row(r,"t")).join("");
+  $("uhaul").textContent=d.uhaul;
+  $("roslink").href=d.rosLink;
+  $("progs").innerHTML=d.progs.map(p=>`<li><b>${p[0]}:</b> <a href="${p[2]}">${p[1]}</a></li>`).join("");
+  $("att").innerHTML=d.att.map(a=>row([a[0],"<b>"+a[1]+"</b>"])).join("");
+  for(const b of ["d1","d2"])$(b).setAttribute("aria-pressed",b===k);
+  try{history.replaceState(null,"",k==="d2"?"#sat":"#fri")}catch(e){}
+}
+$("d1").addEventListener("click",()=>show("d1"));
+$("d2").addEventListener("click",()=>show("d2"));
+show(location.hash==="#sat"?"d2":"d1");
+}
+</script>
+</body>
+</html>
